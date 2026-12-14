@@ -368,7 +368,7 @@
                   }
                 },
                 "Handler":"index.handler",
-                "Runtime":"nodejs24.x",
+                "Runtime":"nodejs26.x",
                 "MemorySize":128,
                 "Timeout": 5,
                 "Tags": [
@@ -438,7 +438,7 @@
                "S3Key": "packages/lambda/al-cwe-collector.zip"
             },
             "Handler":"index.handler",
-            "Runtime":"nodejs24.x",
+            "Runtime":"nodejs26.x",
             "MemorySize":128,
             "Timeout":300,
             "Environment":{
